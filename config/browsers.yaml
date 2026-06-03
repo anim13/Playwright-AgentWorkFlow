@@ -1,0 +1,15 @@
+chromium:
+  name: "Chromium"
+  version: "latest"
+  args:
+    - "--disable-blink-features=AutomationControlled"
+
+firefox:
+  name: "Firefox"
+  version: "latest"
+  args: []
+
+webkit:
+  name: "WebKit"
+  version: "latest"
+  args: []

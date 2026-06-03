@@ -1,0 +1,14 @@
+base_url: "https://www.saucedemo.com"
+timeout: 30000
+wait_timeout: 5000
+headless: true
+slow_motion: 0
+screenshot_on_failure: true
+video_on_failure: false
+trace_on_failure: false
+viewport:
+  width: 1280
+  height: 720
+performance:
+  page_load_max: 2500
+action_response_max: 500

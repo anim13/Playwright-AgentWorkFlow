@@ -1,0 +1,19 @@
+development:
+  url: "http://localhost:3000"
+  headless: false
+  slow_motion: 100
+
+testing:
+  url: "https://www.saucedemo.com"
+  headless: true
+  slow_motion: 0
+
+staging:
+  url: "https://staging.saucedemo.com"
+  headless: true
+  slow_motion: 0
+
+production:
+  url: "https://www.saucedemo.com"
+  headless: true
+  slow_motion: 0
